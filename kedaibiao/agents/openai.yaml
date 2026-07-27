@@ -1,7 +1,0 @@
-interface:
-  display_name: "Kedaibiao"
-  short_description: "从需求判断到提示词、生成、审核和定向迭代的通用图片工作流"
-  default_prompt: "使用 $kedaibiao 把我的图片需求整理成可执行的生成方案，并按质量闸门审核结果。"
-
-policy:
-  allow_implicit_invocation: true
